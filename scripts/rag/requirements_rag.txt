@@ -1,0 +1,29 @@
+# Requirements for RAG Implementation
+
+# Vector Database (choose one)
+chromadb>=0.4.0  # Local vector DB (recommended for testing)
+# OR
+# pinecone-client>=2.2.0  # Cloud vector DB
+# OR use AWS OpenSearch (managed service)
+
+# Embedding Models
+sentence-transformers>=2.2.0  # Free, local embeddings
+# OR
+# openai>=1.0.0  # For OpenAI embeddings (paid)
+
+# LLM (choose one)
+openai>=1.0.0  # For GPT models (requires API key)
+# OR
+# boto3>=1.28.0  # For AWS Bedrock (already installed)
+# OR
+# ollama  # For local LLM
+
+# AWS (already in main requirements.txt)
+boto3>=1.28.0
+botocore>=1.31.0
+
+# Utilities
+python-dotenv>=1.0.0  # For managing API keys
+
+
+

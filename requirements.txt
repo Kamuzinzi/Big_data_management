@@ -1,0 +1,39 @@
+# Python Requirements for LG Customer Service Big Data Project
+
+# Database Drivers
+pymysql>=1.1.0
+sqlalchemy>=2.0.0
+pymongo>=4.6.0
+
+# AWS SDK
+boto3>=1.34.0
+botocore>=1.34.0
+
+# Data Processing
+pandas>=2.1.0
+numpy>=1.24.0
+
+# Excel Reading (for survey questions)
+openpyxl>=3.1.0
+xlrd>=2.0.0
+
+# Word Document Reading (for project instructions)
+python-docx>=1.1.0
+
+# Optional: Data Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# Optional: Web Framework (for new feature dashboard)
+flask>=3.0.0
+dash>=2.14.0
+
+# Optional: Machine Learning (for predictive features)
+scikit-learn>=1.3.0
+
+# Development Tools
+python-dotenv>=1.0.0
+
+
+

@@ -1,0 +1,46 @@
+# Data files - DO NOT COMMIT
+*.csv
+*.xlsx
+*.xls
+
+# Configuration files with sensitive data
+config.py
+*.env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MongoDB playground files (generated)
+*.mongodb
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
